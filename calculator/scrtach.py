@@ -1,0 +1,1 @@
+print("gomu-gomu.py"[-3:])
